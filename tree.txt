@@ -1,0 +1,47 @@
+.
+├── analysis
+│   └── pre_naive_bayes
+│       ├── better_amount_analysis.csv
+│       ├── better_amount_distribution.png
+│       ├── cardholder_analysis.csv
+│       ├── cc_analysis.py
+│       ├── date_group_analysis.csv
+│       ├── date_groups_cross_schedule.csv
+│       ├── date_groups_cross_schedule.py
+│       ├── location_analysis.csv
+│       ├── mcc_analysis.csv
+│       ├── merchant_analysis.csv
+│       └── purchase_category_analysis.csv
+├── associated_data
+│   ├── associated_table.json
+│   ├── conference_teams.csv
+│   └── team_schedules
+│       ├── formated_schedules
+│       ├── raw_schedules
+│       └── raw_to_formated_schedules.py
+├── attempts
+│   └── naive_bayes
+│       ├── classification_dynamic_rule_v00.py
+│       ├── classification_naive_bayes_v00.py
+│       └── classification_naive_bayes_v01.py
+├── data
+│   ├── formated_data
+│   │   ├── all_data_formated.csv
+│   │   ├── mens_baseball_formatted.csv
+│   │   ├── mens_tennis_formatted.csv
+│   │   └── womens_tennis_formatted.csv
+│   ├── raw_data
+│   │   ├── mens_baseball_raw_cc.csv
+│   │   ├── mens_tennis_raw_cc.csv
+│   │   └── womens_tennis_raw_cc.csv
+│   ├── raw_to_formated_cc.py
+│   ├── test_data
+│   ├── training_data
+│   └── validation_data
+├── results
+│   └── post_naive_bayes
+│       ├── complete_classification_results.csv
+│       └── rule_based_classifications.csv
+└── tree.txt
+
+17 directories, 28 files

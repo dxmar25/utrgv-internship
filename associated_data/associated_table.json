@@ -1,0 +1,91 @@
+{
+    "teams": [
+        {
+            "sport_names": ["Women's Tennis", "WTEN", "WTE", "Womens Tennis"],
+            "general_cost_center": 4100005,
+            "operating_cost_center": 4100005,
+            "travel_cost_center": 41000147,
+            "recruiting_cost_center": 41000148,
+            "coach_names": [
+                {
+                    "first_name": "West",
+                    "last_name": "Nott"
+                },
+                {
+                    "first_name": "Ekaterina",
+                    "last_name": "Vorobeva"
+                },
+                {
+                    "first_name": "LaNiece",
+                    "last_name": "Brown"
+                },
+                {
+                    "first_name": "Chase",
+                    "last_name": "Haselhorst"
+                },
+                {
+                    "first_name":"MICHELLE",
+                    "last_name": "GONZALEZ"
+                }
+            ]
+        },
+        {
+            "sport_names": ["Men's Tennis", "MTEN", "MTE", "Mens Tennis"],
+            "general_cost_center": 4100004,
+            "operating_cost_center": 4100004,
+            "travel_cost_center": 41000145,
+            "recruiting_cost_center": 41000146,
+            "coach_names": [
+                {
+                    "first_name": "Nathan",
+                    "last_name": "Robinson"
+                },
+                {
+                    "first_name": "Ekaterina",
+                    "last_name": "Vorobeva"
+                },
+                {
+                    "first_name": "Steven",
+                    "last_name": "Kraus"
+                },
+                {
+                    "first_name": "Nico",
+                    "last_name": "Bodden"
+                },
+                {
+                    "first_name":"MICHELLE",
+                    "last_name": "GONZALEZ"
+                }
+            ]
+        },
+        {
+            "sport_names": ["Mens Baseball", "MBA", "Men's Baseball", "Baseball"],
+            "general_cost_center": 4100003,
+            "operating_cost_center": 4100003,
+            "travel_cost_center": 41000143,
+            "recruiting_cost_center": 41000144,
+            "coach_names": [
+                {
+                    "first_name": "Derek",
+                    "last_name": "Matlock"
+                },
+                {
+                    "first_name": "Roberto",
+                    "last_name": "Martinez"
+                },
+                {
+                    "first_name": "Ryan",
+                    "last_name": "Jackson"
+                },
+                {
+                    "first_name": "Taylor",
+                    "last_name": "Steen"
+                },
+                {
+                    "first_name":"MICHELLE",
+                    "last_name": "GONZALEZ"
+                }
+            ]
+        }
+    ]
+}
